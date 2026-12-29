@@ -20,8 +20,8 @@
 Python 3.12 환경에서 저장소를 받은 뒤 API 의존성을 설치합니다.
 
 ```bash
-git clone https://github.com/2026-capstone-study-stronger/study-stronger-server-public-.git
-cd study-stronger-server-public-
+git clone https://github.com/2026-capstone-study-stronger/study-stronger-server-public.git
+cd study-stronger-server-public
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 cp -n .env.example .env
